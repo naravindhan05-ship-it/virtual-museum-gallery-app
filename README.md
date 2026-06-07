@@ -28,33 +28,6 @@ experience.
 - **State management** — lightweight, provider-style `ChangeNotifier` exposed
   via an `InheritedNotifier` (no external packages).
 
-## Screenshots
-
-> Add your screenshots to a `screenshots/` folder in the project root using the
-> file names below, then they will render automatically here.
-
-| Home | Artwork Detail | Search |
-| --- | --- | --- |
-| ![Home](screenshots/home.png) | ![Detail](screenshots/detail.png) | ![Search](screenshots/search.png) |
-
-| Make an Offer | Profile |
-| --- | --- |
-| ![Offer](screenshots/offer.png) | ![Profile](screenshots/profile.png) |
-
-### How to capture screenshots
-
-With the app running on a device or emulator:
-
-```bash
-flutter run
-# then, in another terminal:
-flutter screenshot --out=screenshots/home.png
-```
-
-Or take screenshots on the emulator/device and save them into `screenshots/`
-with the matching names (`home.png`, `detail.png`, `search.png`, `offer.png`,
-`profile.png`).
-
 ## Tech Stack
 
 - **Flutter** (Material 3) · **Dart**
